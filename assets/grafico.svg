@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="364" viewBox="0 0 760 364">
+<rect width="100%" height="100%" fill="#fdf8ec"/>
+<text x="24" y="34" font-family="Georgia,serif" font-size="20" fill="#4a3620">Estoque atual x mínimo (marca vermelha)</text>
+<text x="24" y="70" font-family="Georgia,serif" font-size="14" fill="#4a3620">Arroz branco 5 kg</text>
+<rect x="280" y="54" width="96.0" height="20" fill="#5b8c5a"/>
+<line x1="344.0" y1="51" x2="344.0" y2="77" stroke="#b3402e" stroke-width="3"/>
+<text x="384.0" y="70" font-family="Georgia,serif" font-size="14" fill="#4a3620">18 un (mín. 12)</text>
+<text x="24" y="106" font-family="Georgia,serif" font-size="14" fill="#4a3620">Leite integral 1 L</text>
+<rect x="280" y="90" width="224.0" height="20" fill="#5b8c5a"/>
+<line x1="440.0" y1="87" x2="440.0" y2="113" stroke="#b3402e" stroke-width="3"/>
+<text x="512.0" y="106" font-family="Georgia,serif" font-size="14" fill="#4a3620">42 un (mín. 30)</text>
+<text x="24" y="142" font-family="Georgia,serif" font-size="14" fill="#4a3620">Queijo muçarela kg</text>
+<rect x="280" y="126" width="37.3" height="20" fill="#e8a13a"/>
+<line x1="333.3" y1="123" x2="333.3" y2="149" stroke="#b3402e" stroke-width="3"/>
+<text x="325.3" y="142" font-family="Georgia,serif" font-size="14" fill="#4a3620">7 un (mín. 10)</text>
+<text x="24" y="178" font-family="Georgia,serif" font-size="14" fill="#4a3620">Iogurte natural</text>
+<rect x="280" y="162" width="133.3" height="20" fill="#5b8c5a"/>
+<line x1="386.7" y1="159" x2="386.7" y2="185" stroke="#b3402e" stroke-width="3"/>
+<text x="421.3" y="178" font-family="Georgia,serif" font-size="14" fill="#4a3620">25 un (mín. 20)</text>
+<text x="24" y="214" font-family="Georgia,serif" font-size="14" fill="#4a3620">Café torrado 500 g</text>
+<rect x="280" y="198" width="48.0" height="20" fill="#e8a13a"/>
+<line x1="344.0" y1="195" x2="344.0" y2="221" stroke="#b3402e" stroke-width="3"/>
+<text x="336.0" y="214" font-family="Georgia,serif" font-size="14" fill="#4a3620">9 un (mín. 12)</text>
+<text x="24" y="250" font-family="Georgia,serif" font-size="14" fill="#4a3620">Biscoito recheado</text>
+<rect x="280" y="234" width="320.0" height="20" fill="#b3402e"/>
+<line x1="408.0" y1="231" x2="408.0" y2="257" stroke="#b3402e" stroke-width="3"/>
+<text x="608.0" y="250" font-family="Georgia,serif" font-size="14" fill="#4a3620">60 un (mín. 24)</text>
+<text x="24" y="286" font-family="Georgia,serif" font-size="14" fill="#4a3620">Azeite 500 ml</text>
+<rect x="280" y="270" width="26.7" height="20" fill="#e8a13a"/>
+<line x1="312.0" y1="267" x2="312.0" y2="293" stroke="#b3402e" stroke-width="3"/>
+<text x="314.7" y="286" font-family="Georgia,serif" font-size="14" fill="#4a3620">5 un (mín. 6)</text>
+<text x="24" y="322" font-family="Georgia,serif" font-size="14" fill="#4a3620">Ovos (dúzia)</text>
+<rect x="280" y="306" width="176.0" height="20" fill="#5b8c5a"/>
+<line x1="376.0" y1="303" x2="376.0" y2="329" stroke="#b3402e" stroke-width="3"/>
+<text x="464.0" y="322" font-family="Georgia,serif" font-size="14" fill="#4a3620">33 un (mín. 18)</text>
+</svg>
